@@ -2,30 +2,30 @@
 Types of ARIN Payloads
 
 Request Payloads (primary)
+- customer
 - delegation
+- message
 - net
 - org
-- customer
-- poc
 - phone
-- message
-- ticket
+- poc
 - roa
+- ticket
 
 Sub-Payloads (secondary)
-- delegation key
 - attachment
-- net block
 - attachment reference
-- message reference
 - component error
-- phone type
-- multi-line
 - country
+- delegation key
+- message reference
+- multi-line
+- net block
+- phone type
 
 Response Payloads (special)
-- ticketed request
-- payload list
 - error
+- payload list
+- ticketed request
 
 All request payloads may serve as response payloads as well.
