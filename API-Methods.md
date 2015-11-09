@@ -7,14 +7,14 @@
 /delegation/DELEGATIONNAME
 
     GET             - / Delegation
-    PUT             - / Delegation
+    PUT    Delegation / Delegation
 
 ### Add & Delete Nameserver
 
 /delegation/DELEGATIONNAME/nameserver/NAMESERVER
 
     POST            - / Delegation
-    DELETE Delegation / Delegation
+    DELETE          - / Delegation
 
 ### Delete All Nameservers
 
