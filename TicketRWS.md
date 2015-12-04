@@ -21,6 +21,8 @@ public Ticket TicketRWS::read ( Ticket $ticket [, bool $msgRefs = false ] )
 ```
 Retrieves a _Ticket_ payload. If `true`is passed as second parameter, the messages and attachments are only referenced.
 
+The ticket number is without the "ARIN-" prefix unlike the numbers shown in your ARIN account (you can see it correctly in the ticket’s URL, though).
+
 ## Get Ticket Summary
 
 ```php
