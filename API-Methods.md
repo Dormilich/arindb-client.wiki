@@ -9,6 +9,8 @@
     GET             - / Delegation
     PUT    Delegation / Delegation
 
+Test status: OK
+
 ### Add & Delete Nameserver
 
 /delegation/DELEGATIONNAME/nameserver/NAMESERVER
@@ -16,11 +18,15 @@
     POST            - / Delegation
     DELETE          - / Delegation
 
+Test status: OK
+
 ### Delete All Nameservers
 
 /delegation/DELEGATIONNAME/nameservers
 
     DELETE          - / Delegation
+
+Test status: OK
 
 ## network
 
@@ -32,11 +38,15 @@
     DELETE          - / Ticketed Request
     PUT           NET / NET
 
+Test status: OK
+
 ### Get Delegations
 
 /net/NETHANDLE/delegations
 
     GET             - / Payload List (Delegation)
+
+Test status: functionality not implemented
 
 ### Create Recipient ORG
 
@@ -44,11 +54,15 @@
 
     POST          ORG / ORG
 
+Test status: OK
+
 ### Create Recipient Customer
 
 /net/PARENTNETHANDLE/customer
 
     POST     Customer / Customer
+
+Test status: OK
 
 ### Reassign Network
 
@@ -56,11 +70,15 @@
 
     PUT           NET / Ticketed Request
 
+Test status: OK
+
 ### Reallocate Network
 
 /net/PARENTNETHANDLE/reallocate
 
     PUT           NET / Ticketed Request
+
+Test status: working on it
 
 ## poc
 
@@ -72,6 +90,8 @@
     DELETE          - / POC
     PUT           POC / POC
 
+Test status: OK
+
 ### Create POC
 
 /poc<br>
@@ -79,11 +99,15 @@
 
     POST          POC / POC
 
+Test status: partial (didn’t test unlinked POCs)
+
 ### Add Phone
 
 /poc/POCHANDLE/phone
 
     PUT         Phone / Phone
+
+Test status: OK
 
 ### Delete Phone
 
@@ -93,12 +117,16 @@
 
     DELETE          - / Payload List
 
+Test status: OK
+
 ### Add & Delete Email
 
 /poc/POCHANDLE/email/EMAIL
 
     POST            - / POC
     DELETE          - / POC
+
+Test status: OK
 
 ## customer
 
@@ -110,6 +138,8 @@
     DELETE          - / Customer
     PUT      Customer / Customer
 
+Test status: OK
+
 ## ticket
 
     MSGREF := true|false    default: false
@@ -120,6 +150,8 @@
 
     PUT       Message / Message
 
+Test status: untested
+
 ### Get & Modify Ticket
 
 /ticket/TICKETNUMBER?msgRefs=MSGREFS
@@ -127,17 +159,23 @@
     GET             - / Ticket
     PUT        Ticket / Ticket
 
+Test status: untested
+
 ### Modify Status
 
 /ticket/TICKETNUMBER
 
     PUT "/rest/ticket/TICKETNUMBER/ticketStatus/TICKETSTATUS?apikey=APIKEY&msgRefs=MSGREFS" / Ticket
 
+Test status: untested
+
 ### Get Ticket Summary
 
 /ticket/TICKETNUMBER/summary
 
     GET             - / Ticket
+
+Test status: untested
 
 ### Get Ticket List
 
@@ -147,6 +185,8 @@
 
     GET             - / Payload List
 
+Test status: untested
+
 ### Get Ticket Summary List
 
 /ticket/summary;ticketType=TICKETTYPE<br>
@@ -155,17 +195,23 @@
 
     GET             - / Payload List
 
+Test status: untested
+
 ### Get Message
 
 /ticket/TICKETNUMBER/message/MESSAGEID
 
     GET             - / Ticket
 
+Test status: untested
+
 ### Get Attachment
 
 /ticket/TICKETNUMBER/message/MESSAGEID/attachment/ATTACHMENTID
 
     GET             - / Response
+
+Test status: untested
 
 ## roa
 
@@ -175,6 +221,8 @@
 
     POST          ROA / Ticket
 
+Test status: functionality not implemented
+
 ## report
 
 ### ASN Report
@@ -183,11 +231,15 @@
 
     GET             - / Ticket
 
+Test status: untested
+
 ### NET Report
 
 /report/whoWas/net/IPADDRESS
 
     GET             - / Ticket
+
+Test status: untested
 
 ### Association Report
 
@@ -195,11 +247,15 @@
 
     GET             - / Ticket
 
+Test status: untested
+
 ### Reassignment Report
 
 /report/reassignment/NETHANDLE
 
     GET             - / Ticket
+
+Test status: untested
 
 ## org
 
@@ -211,11 +267,15 @@
     DELETE          - / ORG
     PUT           ORG / ORG
 
+Test status: OK
+
 ### Create ORG
 
 /org
 
     POST          ORG / Ticket
+
+Test status: untested
 
 ### Add & Remove POC
 
@@ -223,6 +283,8 @@
 
     DELETE          - / ORG
     PUT             - / ORG
+
+Test status: functionality not implemented
 
 ## Notes
 
