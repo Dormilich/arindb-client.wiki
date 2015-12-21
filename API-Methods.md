@@ -167,7 +167,7 @@ Test status: untested
 
     PUT "/rest/ticket/TICKETNUMBER/ticketStatus/TICKETSTATUS?apikey=APIKEY&msgRefs=MSGREFS" / Ticket
 
-Test status: untested
+Test status: functionality not implemented, update Ticket instead
 
 ### Get Ticket Summary
 
