@@ -55,18 +55,25 @@ Returns the created resource. Returns a _TicketedRequest_ for a _Net_ payload (w
 Valid options for a create call:
 - Net                            => network
 - Org                            => org
-- Org + Net                      => org for reallocation
-- Org + 'parent-net-handle'      => org for reallocation
-- Customer + Net                 => customer for reassignment
-- Customer + 'parent-net-handle' => customer for reassignment
-- Poc [ + false ]                => immutable Poc
+- Org + Net                      => org for reassignment/reallocation
+- Org + 'parent-net-handle'      => org for reassignment/reallocation
+- Customer + Net                 => customer for simple reassignment
+- Customer + 'parent-net-handle' => customer for simple reassignment
+- Poc + false                    => immutable Poc
 - Poc + true                     => editable Poc
 
 Note: creating a network resource the Net payload must contain:
 - the network’s parent net handle
-- the reassignment customer handle or reallocation org handle
+- the Customer or Org handle
+- the NetBlock(s)
 
-that is, you have to create the respective customer/org resource beforehand
+that is, you have to create the respective Customer/Org resource beforehand
+
+Note: according to discussion with the ARIN support you can create an IP range of multiple prefix lengths 
+as long as they form a continuous block (e.g. 127.0.0.0/27 + 127.0.0.32/30)
+
+Note: the Poc object contains a setting (`Poc::makeLink( [ boolean $param ] )`) that provides a default 
+value (`true`) for the _makeLink_ option in the REST request if the parameter is not explicitly set.
 
 ## Modify Resource / Add Sub-resource
 
